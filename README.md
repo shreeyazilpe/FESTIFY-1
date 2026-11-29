@@ -1,6 +1,6 @@
 # FESTIFY-1
 COLLEGE EVENT MANAGER WEBSITE 
-A website which organizes all your events happening in your college like hackathons, workshops, competitions all in one place .You can also register for them in the website itself.
+A website which organizes all your events happening in your college like hackathons, workshops, competitions all in one place .You can also register for them in the website itself.Makes event information accessible in one place.
 
 ##PROJECTS LINKS
 ##1.FIGMA UI DESIGN
