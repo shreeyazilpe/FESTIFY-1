@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FESTify - Register</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #dda8df;
+            min-height: 100vh;
+            border: 5px solid #c38ac8;
+            font-family: 'Roboto Slab', Georgia, serif;
+        }
+        h1 {
+            color:#171017;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .register-card {
+            width: 700px;
+            height: 913px;
+            background-color: #fbe6fa;
+            margin: 45px auto;
+            padding: 50px 60px;
+        }
+        .register-title {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            font-size: 35px;
+            font-weight: 900;
+            color: #080508;
+            margin-bottom: 44px;
+        }
+        .input-box {
+            width: 100%;
+            height: 81px;
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            padding: 0 22px;
+            margin-bottom: 69px;
+            box-shadow: 5px 3px 3px rgba(0, 0, 0, 0.04);
+        }
+
+        .input-box i {
+            font-size: 29px;
+            color: #161616;
+            width: 47px;
+            flex-shrink: 0;
+        }
+
+        .input-box input {
+            width: 100%;
+            height: 100%;
+            border: none;
+            outline: none;
+            background: transparent;
+            font-family: 'Roboto Slab', Georgia, serif;
+            font-size: 34px;
+            font-weight: 900;
+            color: #333;
+        }
+
+        .input-box input::placeholder {
+            color: #a6a6a6;
+            opacity: 1;
+            font-weight: 900;
+        }
+        .register-button {
+            display: block;
+            width: 326px;
+            height: 72px;
+            margin: 75px auto 9px;
+            border: none;
+            border-radius: 21px;
+            background-color: #cc65e8;
+            color: white;
+            font-family: 'Roboto Slab', Georgia, serif;
+            font-size: 34px;
+            font-weight: 900;
+            text-align: center;
+            text-decoration: none;
+            line-height: 72px;
+        }
+        .register-button:hover {
+            background-color: #c256df;
+            color: white;
+        }
+        .login-text {
+            text-align: center;
+            font-family: 'Roboto Slab', Georgia, serif;
+            font-size: 19px;
+            font-weight: 400;
+            color: #171017;
+        }
+        .login-text a {
+            color: #171017;
+            text-decoration: none;
+        }
+        .login-text a:hover {
+            color: #8e269e;
+            text-decoration: underline;
+        }
+        @media (max-width: 768px) {
+            body {
+                border-width: 3px;
+            }
+            .register-card {
+                width: 90%;
+                height: auto;
+                min-height: 650px;
+                margin: 30px auto;
+                padding: 35px 25px;
+            }
+            .register-title {
+                font-size: 29px;
+                margin-bottom: 40px;
+            }
+            .input-box {
+                height: 65px;
+                margin-bottom: 40px;
+                padding: 0 15px;
+            }
+            .input-box i {
+                font-size: 23px;
+                width: 40px;
+            }
+            .input-box input {
+                font-size: 22px;
+            }
+            .register-button {
+                width: 70%;
+                height: 60px;
+                line-height: 60px;
+                font-size: 26px;
+                margin-top: 55px;
+            }
+            .login-text {
+                font-size: 15px;
+            }
+
+        }
+        @media (max-width: 400px) {
+
+            .register-card {
+                width: 94%;
+                padding: 30px 18px;
+            }
+
+            .register-title {
+                font-size: 26px;
+            }
+
+            .input-box input {
+                font-size: 18px;
+            }
+
+            .register-button {
+                width: 80%;
+                font-size: 24px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>FESTify</h1>
+
+    <div class="register-card">
+        <h1 class="register-title">
+            Create Account
+        </h1>
+
+        <form action="home.html" method="get">
+
+            <div class="input-box">
+
+                <i class="bi bi-person"></i>
+
+                <input
+                    type="text"
+                    name="fullname"
+                    placeholder="Full Name"
+                    required
+                >
+            </div>
+            <div class="input-box">
+                <i class="bi bi-envelope-fill"></i>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Email Address"
+                    required
+                >
+
+            </div>
+            <div class="input-box">
+                <i class="bi bi-telephone"></i>
+                <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Phone Number"
+                    required
+                >
+
+            </div>
+            <div class="input-box">
+
+                <i class="bi bi-card-list"></i>
+
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Password"
+                    required
+                >
+            </div>
+            <button type="submit" class="register-button">
+                Register
+            </button>
+        </form>
+        <p class="login-text">
+            Already have an account?
+            <a href="login.html">LoginHere</a>
+        </p>
+    </div>
+</body>
+</html>

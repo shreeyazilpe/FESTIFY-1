@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FESTify - SOLO3.0</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #aa76b0;
+    font-family: Arial, sans-serif;
+}
+.main {
+    width: calc(100% - 12px);
+    margin: 6px;
+    background-color: #dfa6e3;
+    border: 3px solid #d8a2dc;
+    aspect-ratio: 407 / 280;
+    position: relative;
+    overflow: hidden;
+    container-type: inline-size;
+}
+.logo {
+    position: absolute;
+    left: 1.2%;
+    top: 4%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 4cqw;
+    height: 4cqw;
+    object-fit: contain;
+}
+
+.logo span {
+    font-family: 'Bree Serif', serif;
+    font-size: 3.4cqw;
+    font-weight: bold;
+    color: #50106d;
+}
+
+.navbar-links {
+    position: absolute;
+    right: 8%;
+    top: 6%;
+    display: flex;
+    align-items: center;
+    gap: 2.8cqw;
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: #54206b;
+    font-size: 1.9cqw;
+    font-weight: bold;
+}
+
+.navbar-links .nav-icon {
+    font-size: 2.5cqw;
+    color: #171019;
+}
+
+.profile {
+    background-color: #c875dd;
+    border: 1px solid #a84ec3;
+    padding: 0 0.5cqw;
+}
+.event-image {
+    position: absolute;
+    left: 17.2%;
+    top: 15.5%;
+    width: 21.5%;
+    height: 43%;
+    object-fit: cover;
+}
+.event-title {
+    position: absolute;
+    left: 1.5%;
+    top: 62.5%;
+    font-family: Arial, sans-serif;
+    font-size: 3.8cqw;
+    font-weight: 900;
+    color: #080808;
+    margin: 0;
+}
+
+.tagline {
+    position: absolute;
+    left: 1.5%;
+    top: 70%;
+    font-size: 2cqw;
+    font-weight: bold;
+    color: black;
+}
+.register-card {
+    position: absolute;
+    left: 57%;
+    top: 15%;
+    width: 37.5%;
+    height: 70%;
+    background-color: #f9e8fa;
+    border-radius: 1.8cqw;
+    padding: 1.5cqw;
+    text-align: center;
+}
+.register-icon {
+    width: 7cqw;
+    height: 7cqw;
+    background-color: #e9a5ed;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.5cqw;
+    font-size: 4cqw;
+    color: #301039;
+}
+.register-card h2 {
+    font-size: 2.8cqw;
+    font-weight: 900;
+    color: black;
+    margin-bottom: 1cqw;
+}
+
+.register-card .register-subtitle {
+    font-family: 'Bree Serif', serif;
+    font-size: 1.8cqw;
+    color: black;
+    margin-bottom: 1cqw;
+    white-space: nowrap;
+}
+.form-group {
+    height: 8.8%;
+    min-height: 0;
+    background-color: white;
+    border-radius: 1.2cqw;
+    display: flex;
+    align-items: center;
+    margin-bottom: 2.2%;
+    padding: 0 1.2cqw;
+    gap: 1cqw;
+}
+.form-group i {
+    font-size: 2.1cqw;
+    color: #39313b;
+}
+.form-group input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    font-size: 2.2cqw;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+.form-group input::placeholder {
+    color: #b4adb5;
+    opacity: 1;
+}
+.register-btn {
+    width: 100%;
+    height: 10%;
+    border: none;
+    border-radius: 1.2cqw;
+    background-color: #e79be9;
+    color: #170d19;
+    font-size: 2.7cqw;
+    font-weight: 900;
+    margin-top: 0.5cqw;
+}
+.event-details {
+    position: absolute;
+    left: 1.5%;
+    top: 75.5%;
+    width: 49%;
+}
+
+.details-row {
+    display: flex;
+    align-items: center;
+    gap: 1.5cqw;
+    margin-bottom: 1cqw;
+    white-space: nowrap;
+}
+
+.details-row span {
+    font-size: 1.9cqw;
+    font-weight: bold;
+    color: black;
+}
+
+.details-row i {
+    font-size: 2.1cqw;
+    margin-right: 0.5cqw;
+}
+
+.about-event {
+    position: absolute;
+    left: 1.5%;
+    top: 88.5%;
+    width: 49%;
+}
+
+.about-event h4 {
+    font-size: 2cqw;
+    font-weight: 900;
+    margin-bottom: 0.5cqw;
+    color: black;
+}
+
+.about-event p {
+    font-size: 1.45cqw;
+    line-height: 1.3;
+    color: black;
+    margin: 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="main">
+
+    <a href="" class="logo">
+
+        <img src="hero.png" alt="FESTify Logo">
+        <span>FESTify</span>
+    </a>
+    <div class="navbar-links">
+
+        <a href="home.html">HOME</a>
+
+        <a href="events.html">EVENTS</a>
+
+        <a href="about.html">ABOUT</a>
+
+        <a href="NOTIFICATION-LINK" class="nav-icon">
+            <i class="bi bi-bell"></i>
+        </a>
+
+        <a href="events.html" class="nav-icon">
+            <i class="bi bi-search"></i>
+        </a>
+        <a href="login.html" class="nav-icon profile">
+            <i class="bi bi-person"></i>
+        </a>
+
+    </div>
+    <img src="solo.png"
+         alt="SOLO3.0 Event"
+         class="event-image">
+    <h1 class="event-title">SOLO3.0</h1>
+
+    <p class="tagline">
+        Show your talent.Feel the vibe.
+    </p>
+    <div class="register-card">
+        <div class="register-icon">
+            <i class="bi bi-person"></i>
+        </div>
+
+        <h2>Register</h2>
+
+        <p class="register-subtitle">
+            Join Festify and never miss a chance
+        </p>
+        <form action="home.html" method="post">
+            <div class="form-group">
+                <i class="bi bi-person-fill"></i>
+                <input type="text"
+                       placeholder="Full Name"
+                       name="fullname">
+
+            </div>
+            <div class="form-group">
+                <i class="bi bi-telephone-fill"></i>
+                <input type="tel"
+                       placeholder="Contact Number"
+                       name="contact">
+            </div>
+            <div class="form-group">
+                <i class="bi bi-envelope-fill"></i>
+                <input type="email"
+                       placeholder="Email Address"
+                       name="email">
+            </div>
+            <div class="form-group">
+                <i class="bi bi-people-fill"></i>
+                <input type="text"
+                       placeholder="Team Name(if applicable)"
+                       name="team">
+            </div>
+            <button type="submit" class="register-btn">
+                Register Now →
+            </button>
+        </form>
+    </div>
+    <div class="event-details">
+        <div class="details-row">
+            <span>
+                <i class="bi bi-calendar-event"></i>
+                Sat 28 Nov
+            </span>
+            <span>
+                <i class="bi bi-geo-alt"></i>
+                Near Football
+                Ground
+            </span>
+            <span>
+                <i class="bi bi-star-fill"></i>
+                For Freshers
+                Only
+            </span>
+        </div>
+        <div class="details-row">
+            <span>
+                <i class="bi bi-clock"></i>
+                5-9 pm
+            </span>
+        </div>
+    </div>
+    <div class="about-event">
+        <h4>About the event:</h4>
+        <p>
+            Get ready for an electrifying night of solo performances
+            as our talented students showcase their talent and rock
+            on the stage.
+        </p>
+    </div>
+</div>
+</body>
+</html>

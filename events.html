@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FESTify - Events</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #aa76b0;
+    font-family: Arial, sans-serif;
+}
+.main {
+    width: calc(100% - 12px);
+    margin: 6px;
+    background: #dfa6e3;
+    border: 3px solid #d8a2dc;
+    aspect-ratio: 548 / 322;
+    position: relative;
+    overflow: hidden;
+    container-type: inline-size;
+}
+.logo {
+    position: absolute;
+    left: 1.5%;
+    top: 3.5%;
+    display: flex;
+    align-items: center;
+    gap: 0.5cqw;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 4cqw;
+    height: 4cqw;
+    object-fit: contain;
+}
+
+.logo span {
+    font-family: 'Bree Serif', serif;
+    font-size: 3.1cqw;
+    font-weight: bold;
+    color: #50106d;
+}
+
+.navbar-links {
+    position: absolute;
+    right: 3.5%;
+    top: 4%;
+    display: flex;
+    align-items: center;
+    gap: 3.5cqw;
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: #54206b;
+    font-size: 1.9cqw;
+    font-weight: bold;
+}
+
+.navbar-links .nav-icon {
+    font-size: 2.5cqw;
+    color: #171019;
+}
+
+.profile {
+    background: #c875dd;
+    border: 1px solid #a84ec3;
+    padding: 0 0.5cqw;
+}
+.page-heading {
+    position: absolute;
+    left: 3%;
+    top: 12%;
+}
+
+.page-heading h1 {
+    font-family: 'Bree Serif', serif;
+    font-size: 3.5cqw;
+    font-weight: bold;
+    color: #50106d;
+    margin-bottom: 0.5cqw;
+}
+
+.page-heading p {
+    font-family: 'Bree Serif', serif;
+    font-size: 2.1cqw;
+    color: #241329;
+    margin: 0;
+}
+.search-bar {
+    position: absolute;
+    left: 2.5%;
+    top: 25%;
+    width: 93.5%;
+    height: 8%;
+    background: #fff8ff;
+    border-radius: 3cqw;
+    display: flex;
+    align-items: center;
+    padding: 0 1.5cqw;
+    gap: 1.5cqw;
+}
+
+.search-bar i {
+    font-size: 2.5cqw;
+    color: #797079;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    font-family: 'Bree Serif', serif;
+    font-size: 1.8cqw;
+    color: #25132a;
+}
+
+.search-bar input::placeholder {
+    color: #837b84;
+    opacity: 1;
+}
+.categories {
+    position: absolute;
+    left: 4%;
+    top: 36.5%;
+    display: flex;
+    align-items: center;
+    gap: 4cqw;
+}
+
+.categories a {
+    text-decoration: none;
+    color: #25152b;
+    font-family: 'Bree Serif', serif;
+    font-size: 1.8cqw;
+}
+.events-grid {
+    position: absolute;
+    left: 4%;
+    top: 42%;
+    width: 92%;
+    height: 54%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    column-gap: 5cqw;
+    row-gap: 1.5cqw;
+}
+.event-item {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.event-item img {
+    width: 100%;
+    height: 78%;
+    object-fit: cover;
+    display: block;
+}
+
+.event-item p {
+    font-family: 'Bree Serif', serif;
+    font-size: 1.8cqw;
+    color: white;
+    margin-top: 0.5cqw;
+    margin-bottom: 0;
+    white-space: nowrap;
+}
+@media(max-width: 500px) {
+
+    .navbar-links {
+        gap: 2cqw;
+    }
+
+    .events-grid {
+        column-gap: 3cqw;
+    }
+
+}
+</style>
+</head>
+<body>
+<div class="main">
+    <a href="YOUR-LOGO-LINK" class="logo">
+
+        <img src="hero.png" alt="FESTify Logo">
+
+        <span>FESTify</span>
+
+    </a>
+    <div class="navbar-links">
+
+        <a href="home.html">HOME</a>
+
+        <a href="events.html">EVENTS</a>
+
+        <a href="about.html">ABOUT</a>
+
+        <a href="NOTIFICATION-LINK" class="nav-icon">
+            <i class="bi bi-bell"></i>
+        </a>
+
+        <a href="events.html" class="nav-icon">
+            <i class="bi bi-search"></i>
+        </a>
+
+        <a href="login.html" class="nav-icon profile">
+            <i class="bi bi-person"></i>
+        </a>
+
+    </div>
+    <div class="page-heading">
+
+        <h1>Events</h1>
+
+        <p>
+            Discover exciting events happening around campus!
+        </p>
+
+    </div>
+    <div class="search-bar">
+
+        <i class="bi bi-search"></i>
+
+        <input type="text"
+               placeholder="Search Events"
+               name="search">
+
+    </div>
+    <div class="categories">
+
+        <a href="ALL-EVENTS-LINK">ALL</a>
+
+        <a href="SPORTS-LINK">Sports</a>
+
+        <a href="TECHNICAL-LINK">Technical</a>
+
+        <a href="CULTURAL-LINK">Cultural</a>
+
+        <a href="OTHER-LINK">Other</a>
+
+    </div>
+    <div class="events-grid">
+        <a href="BATTLE-OF-BANDS-LINK" class="event-item">
+            <img src="battleofbands.png"
+                 alt="Battle of Bands">
+            <p>Battle of Bands</p>
+
+        </a>
+        <a href="QUIZ-LINK" class="event-item">
+
+            <img src="quiz.png"
+                 alt="Quiz">
+
+            <p>Quiz</p>
+
+        </a>
+        <a href="" class="event-item">
+
+            <img src="dance.png"
+                 alt="Dance">
+
+            <p>Dance</p>
+
+        </a>
+        <a href="" class="event-item">
+
+            <img src="photographycontest.png"
+                 alt="Photography Contest">
+
+            <p>Photography Contest</p>
+
+        </a>
+        <a href="TECH-SPRINT-LINK" class="event-item">
+
+            <img src="techsprint.png"
+                 alt="Tech Sprint">
+
+            <p>Tech Sprint</p>
+
+        </a>
+        <a href="ART-ATTACK-LINK" class="event-item">
+
+            <img src="artattack.png"
+                 alt="Art Attack">
+
+            <p>ART ATTACK</p>
+
+        </a>
+    </div>
+</div>
+</body>
+</html>

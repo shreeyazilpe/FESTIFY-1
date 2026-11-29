@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FESTify - Login</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #aa76b0;
+    font-family: Arial, sans-serif;
+}
+
+.main {
+    width: calc(100% - 12px);
+    margin: 6px;
+    background: #dfa6e3;
+    border: 3px solid #d8a2dc;
+    aspect-ratio: 433 / 282;
+    position: relative;
+    overflow: hidden;
+    container-type: inline-size;
+}
+
+.logo {
+    position: absolute;
+    left: 1.2%;
+    top: 4%;
+    display: flex;
+    align-items: center;
+    gap: 0.5cqw;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 4cqw;
+    height: 4cqw;
+    object-fit: contain;
+}
+
+.logo span {
+    font-family: 'Bree Serif', serif;
+    font-size: 3.2cqw;
+    font-weight: bold;
+    color: #50106d;
+}
+
+.login-card {
+    position: absolute;
+    left: 28.5%;
+    top: 8%;
+    width: 44.5%;
+    height: 86%;
+    background: #f9e8fa;
+    padding: 2.2cqw;
+    text-align: center;
+}
+
+
+.tabs {
+    width: 100%;
+    height: 8%;
+    min-height: 0;
+    background: #e3a4e8;
+    border-radius: 2cqw;
+    display: flex;
+    overflow: hidden;
+    margin-bottom: 3cqw;
+}
+
+.tabs a {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 2.1cqw;
+    font-weight: bold;
+    color: #38133e;
+}
+
+.tabs .active {
+    background: #d36bea;
+    border-radius: 2cqw;
+    color: white;
+}
+
+.login-card h2 {
+    font-family: 'Bree Serif', serif;
+    font-size: 2.5cqw;
+    font-weight: bold;
+    color: #171017;
+    margin-bottom: 0.5cqw;
+}
+
+.welcome-text {
+    font-family: 'Bree Serif', serif;
+    font-size: 1.8cqw;
+    color: #211323;
+    margin-bottom: 2.5cqw;
+}
+
+.form-group {
+    width: 100%;
+    height: 8%;
+    background: #d9d9d9;
+    border-radius: 1.5cqw;
+    display: flex;
+    align-items: center;
+    padding: 0 1.5cqw;
+    gap: 1cqw;
+    margin-bottom: 2.5cqw;
+}
+
+.form-group i {
+    font-size: 2.4cqw;
+    color: #252027;
+}
+
+.form-group input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    font-size: 2cqw;
+    font-family: 'Bree Serif', serif;
+    color: #171017;
+}
+
+.form-group input::placeholder {
+    color: #171017;
+    opacity: 1;
+}
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 1cqw;
+    text-align: left;
+    font-size: 1.8cqw;
+    font-weight: bold;
+    color: #171017;
+    margin-top: 0.5cqw;
+}
+
+.remember input {
+    width: 2cqw;
+    height: 2cqw;
+    accent-color: #d36bea;
+}
+.login-btn {
+    width: 92%;
+    height: 7%;
+    background: #d36bea;
+    border: none;
+    border-radius: 2cqw;
+    color: white;
+    font-size: 1.9cqw;
+    font-weight: bold;
+    margin-top: 4cqw;
+}
+.divider {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1cqw;
+    margin-top: 3.5cqw;
+    margin-bottom: 1cqw;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #211323;
+}
+.divider span {
+    font-size: 1.8cqw;
+    font-weight: bold;
+}
+.account-text {
+    font-size: 1.8cqw;
+    font-weight: bold;
+    color: #171017;
+    margin-bottom: 3cqw;
+}
+.register-btn {
+    display: inline-block;
+    width: 43%;
+    height: 6%;
+    background: #e5a0e9;
+    color: #29122e;
+    text-decoration: none;
+    font-size: 1.8cqw;
+    font-weight: bold;
+    padding-top: 0.8cqw;
+}
+</style>
+</head>
+<body>
+<div class="main">
+    <a href="HOME-LINK" class="logo">
+
+        <img src="hero.png" alt="FESTify Logo">
+
+        <span>FESTify</span>
+
+    </a>
+    <div class="login-card">
+        <div class="tabs">
+            <a href="login.html" class="active">
+                Login
+            </a>
+
+            <a href="register.html">
+                Register
+            </a>
+
+        </div>
+        <h2>Welcome Back!!</h2>
+        <p class="welcome-text">
+            Login to manage your login and book up
+        </p>
+        <form action="home.html" method="post">
+            <div class="form-group">
+
+                <i class="bi bi-person-fill"></i>
+
+                <input type="email"
+                       name="email"
+                       placeholder="Email Address"
+                       required>
+            </div>
+            <div class="form-group">
+                <i class="bi bi-keyboard"></i>
+                <input type="password"
+                       name="password"
+                       placeholder="Password"
+                       required>
+            </div>
+            <label class="remember">
+                <input type="checkbox" name="remember">
+                Remember Me
+            </label>
+            <button type="submit" class="login-btn">
+                Login
+            </button>
+        </form>
+        <div class="divider">
+            <span>OR</span>
+        </div>
+        <p class="account-text">
+            Don't have account?
+        </p>
+        <a href="register.html" class="register-btn">
+            Register
+        </a>
+    </div>
+</div>
+</body>
+</html>
