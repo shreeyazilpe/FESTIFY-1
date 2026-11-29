@@ -1,0 +1,32 @@
+
+# Festify – College Event Management Website
+
+## Project Overview
+Festify is a college event management website designed to help students explore college events and register for activities.
+
+## Technologies Used
+- HTML5
+- CSS3
+- Bootstrap 5
+- Figma
+
+## Figma Design
+[Click here to view the Figma design](https://www.figma.com/design/3mgZG4stWZuJCpf69xQjjV/Festify?node-id=0-1&t=WgQDNHKZFHfPoJjP-1)
+
+## Figma Prototype link
+(https://www.figma.com/proto/3mgZG4stWZuJCpf69xQjjV/Festify?node-id=0-1&t=WgQDNHKZFHfPoJjP-1)
+## Features
+- Home page
+- Events section
+- Event registration page
+- About Us page
+- Responsive layout
+
+## Project Structure
+The repository contains the complete HTML, CSS, Bootstrap and image files used to develop the website.
+
+## Developed By
+Your Name / Team Members
+
+## Project Repository
+GitHub
